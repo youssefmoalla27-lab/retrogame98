@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Retro Palace 98, un mini portail de jeux a l'ancienne avec une ambiance vieux web et des bornes arcade maison."
+    />
+    <meta name="theme-color" content="#0a1647" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Retro Palace 98 | Mini jeux a l'ancienne</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="top-banner">
+        <p class="top-status">Connexion 56k detectee | Meilleur vu en 1024x768 | Sons OFF mais style ON</p>
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+          Bienvenue sur RETRO PALACE 98 ::: le royaume des mini-jeux pixelises ::: entre, joue, bats le score et signe le livre d'or
+        </marquee>
+      </header>
+
+      <main class="desktop">
+        <aside class="sidebar window" aria-label="Navigation retro">
+          <div class="window-bar">
+            <span>Menu principal.exe</span>
+            <div class="window-actions" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="window-body">
+            <div class="logo-block">
+              <p class="logo-kicker">Arcade vintage</p>
+              <h1>RETRO<br />PALACE 98</h1>
+              <p class="logo-note">Un faux vieux site avec de vrais mini-jeux.</p>
+            </div>
+
+            <nav class="nav-stack">
+              <a href="#home">Accueil</a>
+              <a href="#games">Salle d'arcade</a>
+              <a href="#platformer">Pixel Plombier</a>
+              <a href="#dodger">Turbo Dodge</a>
+              <a href="#guestbook">Livre d'or</a>
+            </nav>
+
+            <section class="counter-box" aria-label="Statistiques">
+              <p class="counter-label">Visiteurs du cyber-espace</p>
+              <p class="counter-value" id="visitor-counter">000000</p>
+              <p class="counter-foot">Derniere mise a jour : <span id="today-label"></span></p>
+            </section>
+
+            <section class="small-box">
+              <p class="small-box-title">Raccourcis clavier</p>
+              <ul>
+                <li>Deplacement : fleches ou WASD</li>
+                <li>Saut : espace ou fleche haut</li>
+                <li>Turbo Dodge : fleches gauche / droite</li>
+              </ul>
+            </section>
+          </div>
+        </aside>
+
+        <div class="main-column">
+          <section class="hero-panel window" id="home">
+            <div class="window-bar">
+              <span>RetroPalaceHome.html</span>
+              <div class="window-actions" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="window-body hero-body">
+              <div class="hero-copy">
+                <p class="hero-kicker">Webmaster recommande</p>
+                <h2>La salle d'arcade perso qui sent le tube cathodique.</h2>
+                <p>
+                  J'ai transforme la page en mini portail de l'epoque, avec des
+                  couleurs flashy, des fenetres a relief et des jeux qui rappellent
+                  les consoles 8-bit. Clique sur une borne, joue tout de suite et
+                  laisse ton pseudo dans le livre d'or.
+                </p>
+
+                <div class="hero-links">
+                  <a class="pixel-button" href="#platformer">Jouer au plombier</a>
+                  <a class="pixel-button alt" href="#dodger">Lancer Turbo Dodge</a>
+                </div>
+              </div>
+
+              <div class="hero-marquee">
+                <div class="hero-sticker blink">NOUVEAU</div>
+                <div class="hero-monitor">
+                  <div class="monitor-screen">
+                    <p>TOP SCORES</p>
+                    <ul>
+                      <li>AAA - 12800 pts</li>
+                      <li>PIX - 09400 pts</li>
+                      <li>YOU - a battre</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="portal-grid" id="games">
+            <article class="portal-card window">
+              <div class="window-bar">
+                <span>Bornes_8bit</span>
+                <div class="window-actions" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <div class="window-body">
+                <p class="card-title">Pixel Plombier</p>
+                <p>Saute de plateforme en plateforme, ramasse les disquettes et touche le drapeau.</p>
+              </div>
+            </article>
+
+            <article class="portal-card window">
+              <div class="window-bar">
+                <span>Arcade_Reflex</span>
+                <div class="window-actions" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <div class="window-body">
+                <p class="card-title">Turbo Dodge</p>
+                <p>Esquive les meteores le plus longtemps possible dans une ambiance de borne neon.</p>
+              </div>
+            </article>
+
+            <article class="portal-card window">
+              <div class="window-bar">
+                <span>Zone_bonus</span>
+                <div class="window-actions" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <div class="window-body">
+                <p class="card-title">Livre d'or</p>
+                <p>Comme les vrais vieux sites : un mur de pseudos, de messages et de petites declarations nostalgie.</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="game-section window" id="platformer">
+            <div class="window-bar">
+              <span>pixel-plombier.arcade</span>
+              <div class="window-actions" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="window-body">
+              <div class="section-heading">
+                <div>
+                  <p class="section-kicker">Borne 01</p>
+                  <h3>Pixel Plombier</h3>
+                </div>
+                <p class="section-text">
+                  Un petit jeu de plateforme inspire des classiques 8-bit. Bouge, saute, attrape les disquettes et rejoins la sortie sans toucher les crabes.
+                </p>
+              </div>
+
+              <div class="hud-grid" aria-label="Score du jeu de plateforme">
+                <div class="hud-box">
+                  <span>Score</span>
+                  <strong id="platform-score">0</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Vies</span>
+                  <strong id="platform-lives">3</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Niveau</span>
+                  <strong id="platform-level">1</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Message</span>
+                  <strong id="platform-message">Pret</strong>
+                </div>
+              </div>
+
+              <div class="arcade-frame">
+                <canvas
+                  id="platformer-canvas"
+                  width="640"
+                  height="360"
+                  aria-label="Jeu de plateforme Pixel Plombier"
+                ></canvas>
+              </div>
+
+              <div class="control-row">
+                <button class="pixel-button" id="platform-start" type="button">Lancer la partie</button>
+                <button class="pixel-button alt" id="platform-reset" type="button">Recommencer</button>
+              </div>
+
+              <div class="touch-controls" aria-label="Controles tactiles du jeu de plateforme">
+                <button class="touch-button" type="button" data-platform-control="left">Gauche</button>
+                <button class="touch-button" type="button" data-platform-control="jump">Saut</button>
+                <button class="touch-button" type="button" data-platform-control="right">Droite</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="game-section window" id="dodger">
+            <div class="window-bar">
+              <span>turbo-dodge.rom</span>
+              <div class="window-actions" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="window-body">
+              <div class="section-heading">
+                <div>
+                  <p class="section-kicker">Borne 02</p>
+                  <h3>Turbo Dodge</h3>
+                </div>
+                <p class="section-text">
+                  Deplace ton bolide au neon et survis a la pluie de meteores. Plus tu tiens, plus la vitesse grimpe.
+                </p>
+              </div>
+
+              <div class="hud-grid" aria-label="Score du jeu Turbo Dodge">
+                <div class="hud-box">
+                  <span>Distance</span>
+                  <strong id="dodge-score">0</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Record</span>
+                  <strong id="dodge-best">0</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Vitesse</span>
+                  <strong id="dodge-speed">1</strong>
+                </div>
+                <div class="hud-box">
+                  <span>Etat</span>
+                  <strong id="dodge-message">Pret</strong>
+                </div>
+              </div>
+
+              <div class="arcade-frame">
+                <canvas
+                  id="dodger-canvas"
+                  width="640"
+                  height="300"
+                  aria-label="Jeu d'esquive Turbo Dodge"
+                ></canvas>
+              </div>
+
+              <div class="control-row">
+                <button class="pixel-button" id="dodger-start" type="button">Jouer</button>
+                <button class="pixel-button alt" id="dodger-reset" type="button">Reset</button>
+              </div>
+
+              <div class="touch-controls" aria-label="Controles tactiles du jeu Turbo Dodge">
+                <button class="touch-button" type="button" data-dodger-control="left">Gauche</button>
+                <button class="touch-button" type="button" data-dodger-control="right">Droite</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="guestbook window" id="guestbook">
+            <div class="window-bar">
+              <span>livre_dor.txt</span>
+              <div class="window-actions" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="window-body guestbook-body">
+              <div class="section-heading">
+                <div>
+                  <p class="section-kicker">Zone communautaire</p>
+                  <h3>Livre d'or</h3>
+                </div>
+                <p class="section-text">
+                  Laisse un petit message comme sur les vieux sites perso. Les messages restent dans ton navigateur.
+                </p>
+              </div>
+
+              <form class="guestbook-form" id="guestbook-form">
+                <label>
+                  Pseudo
+                  <input id="guestbook-name" name="name" maxlength="18" placeholder="RetroKid" required />
+                </label>
+                <label>
+                  Message
+                  <textarea
+                    id="guestbook-message"
+                    name="message"
+                    maxlength="120"
+                    rows="3"
+                    placeholder="Ce site me rappelle les vraies nuits LAN..."
+                    required
+                  ></textarea>
+                </label>
+                <button class="pixel-button" type="submit">Signer le livre d'or</button>
+              </form>
+
+              <ul class="guestbook-list" id="guestbook-list" aria-live="polite"></ul>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <p>Retro Palace 98 | mini portail de jeux retro</p>
+        <p>&copy; <span id="year"></span> - forge dans le cyber-espace</p>
+      </footer>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Retro Palace 98",
+  "short_name": "Retro98",
+  "description": "Mini portail retro avec un jeu de plateforme pixel et une borne d'esquive arcade.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a1647",
+  "theme_color": "#0a1647",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
